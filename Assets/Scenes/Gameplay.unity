@@ -1009,6 +1009,7 @@ MonoBehaviour:
   botonManual: {fileID: 697991605}
   botonEncendido: 0
   botonAutoEncendido: 0
+  botonesManual: 0
 --- !u!114 &456610759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3040,10 +3041,10 @@ RectTransform:
   - {fileID: 1762242176}
   m_Father: {fileID: 613654208}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 1297, y: 667}
-  m_SizeDelta: {x: 206.5875, y: 91.8815}
+  m_AnchorMin: {x: 0.67543757, y: 0.61600006}
+  m_AnchorMax: {x: 0.67543757, y: 0.61600006}
+  m_AnchoredPosition: {x: -1, y: 2}
+  m_SizeDelta: {x: 206.58752, y: 91.88147}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1540582556
 MonoBehaviour:

@@ -9,6 +9,7 @@ public class AbrirPaneles : MonoBehaviour
     public GameObject botonManual;
     public bool botonEncendido;
     public bool botonAutoEncendido;
+    public bool botonesManual;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,6 +19,7 @@ public class AbrirPaneles : MonoBehaviour
         panelOpciones.SetActive(false);
         botonInicio.SetActive(false);
         botonManual.SetActive(false);
+
     }
 
     public void AbrirPanelOpciones()
@@ -49,10 +51,12 @@ public class AbrirPaneles : MonoBehaviour
         {
             //Cambio el valor del booleano a true
             botonAutoEncendido = true;
+            botonesManual = false;
             //Tiro mensaje de he abierto el panel
             Debug.Log("He abierto el boton");
             //Encender panel
             botonInicio.SetActive(true);
+            
         }
         else //Aquí entra cuando no se cumple la condición de if
         {
